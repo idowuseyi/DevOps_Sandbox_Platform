@@ -1,0 +1,13 @@
+envs/*.json
+envs/*.tmp
+envs/*.state
+logs/*
+!logs/.keep
+logs/archived/*
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+venv/
+node_modules/
+plan/
